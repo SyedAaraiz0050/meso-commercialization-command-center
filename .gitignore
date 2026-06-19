@@ -1,0 +1,17 @@
+# Never commit local configuration or credentials.
+.env
+credentials/
+APIs/
+*.json
+
+# Ignore generated Python and local runtime files.
+__pycache__/
+*.pyc
+.venv/
+# Keep the small public-data snapshot so a fresh clone opens with a working dashboard.
+# Other databases remain local-only by default.
+data/*.db
+!data/meso_command_center.db
+data/private_*.csv
+.streamlit/
+.pytest_cache/

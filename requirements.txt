@@ -1,0 +1,13 @@
+# Runtime dependencies for the local commercialization workflow.
+pandas>=2.2,<3
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+requests>=2.31,<3
+openai>=1.30,<2
+streamlit>=1.35,<2
+plotly>=5.22,<7
+gspread>=6.1,<7
+google-auth>=2.30,<3
+
+# Development dependency used by the included automated checks.
+pytest>=8.2,<9
